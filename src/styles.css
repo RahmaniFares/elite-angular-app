@@ -1,3 +1,7 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles - Tailwind CSS is loaded via CDN in index.html */
 
-@import "tailwindcss";
+
+body {
+    @apply font-sans bg-white text-black;
+}
+
