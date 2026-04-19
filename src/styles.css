@@ -1,6 +1,10 @@
 /* Global styles - Tailwind CSS is loaded via CDN in index.html */
 
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     @apply font-sans bg-white text-black;
 }

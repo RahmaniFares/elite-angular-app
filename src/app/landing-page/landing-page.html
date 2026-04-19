@@ -1,27 +1,34 @@
-<!-- TopAppBar -->
-<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-md">
-  <div class="flex justify-between items-center px-8 py-4 max-w-7xl mx-auto">
+<!-- Navigation Placeholder -->
+<nav class="fixed top-0 left-0 right-0 bg-surface/80 backdrop-blur-md z-50 border-b border-outline-variant/30 px-8 py-4">
+  <div class="max-w-7xl mx-auto flex justify-between items-center">
     <div class="flex items-center gap-3">
-      <img [src]="'elite-logo-500.png'" alt="Elite Lafayette Logo" class="h-20 w-20 object-contain">
-      <span class="text-2xl font-black tracking-tighter text-on-surface font-['Manrope']">ELITE LAFAYETTE</span>
+      <img [src]="'elite-logo-500.png'" alt="Elite Lafayette Logo" class="h-20 w-auto">
+      <div class="text-2xl font-black text-primary-container">Élite Lafayette</div>
     </div>
-    <nav class="hidden md:flex items-center gap-8">
-      <a class="text-red-700 font-bold border-b-2 border-red-600 font-['Inter'] transition-colors" href="#">Accueil</a>
-      <a class="text-on-surface/70 font-medium hover:text-red-600 transition-colors font-['Inter']" href="#services">Services</a>
-      <a class="text-on-surface/70 font-medium hover:text-red-600 transition-colors font-['Inter']" href="#tarifs">Tarifs</a>
-      <a class="text-on-surface/70 font-medium hover:text-red-600 transition-colors font-['Inter']" href="#contact">Contact</a>
-    </nav>
-    <button class="bg-primary-container text-white px-6 py-2.5 rounded-md font-bold text-sm tracking-wide hover:opacity-90 active:scale-95 transition-all">
-      RESERVER
-    </button>
+    <div class="hidden md:flex gap-8 font-bold text-on-surface-variant">
+      <a href="#" class="hover:text-primary transition-colors">Accueil</a>
+      <a href="#reussite" class="hover:text-primary transition-colors">Réussites</a>
+      <a href="#tarifs" class="hover:text-primary transition-colors">Tarifs</a>
+      <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+    </div>
+    <a href="#call-section" class="bg-primary-container text-on-primary px-6 py-2 rounded-md font-bold shadow-lg hover:shadow-primary/20 transition-all">
+      Réserver
+    </a>
   </div>
-</header>
+</nav>
 
-<main class="pt-24">
+<main class="pt-24 bg-white">
   <!-- Hero Section -->
-  <section class="relative overflow-hidden min-h-[751px] flex items-center px-8 hero-gradient">
-    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-      <div class="lg:col-span-7 z-10">
+  <section class="relative overflow-hidden min-h-[751px] flex items-center px-8 bg-white">
+    <!-- Background Image with Red Overlay -->
+    <div class="absolute inset-0 z-0">
+      <img src="assets/images/hundai.png" alt="Driving" class="w-full h-full object-cover opacity-10">
+      <!-- Red Tint Overlay (très clair/subtil) -->
+      <div class="absolute inset-0 bg-red-100/10 mix-blend-multiply"></div>
+    </div>
+
+    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
+      <div class="lg:col-span-6">
         <div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 rounded-full mb-6">
           <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
           <span class="text-primary font-bold text-xs tracking-widest uppercase font-label">Formation d'Excellence</span>
@@ -29,153 +36,97 @@
         <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-on-surface mb-6 leading-[1.1]">
           Auto école <span class="text-primary-container">élite Lafayette</span> tunis
         </h1>
+        <p class="text-xl text-primary font-bold mb-4 italic">
+          "Sérieux, Innovant, Professionnels et avec des Tarifs Compétitifs"
+        </p>
         <p class="text-xl text-on-surface-variant mb-10 max-w-xl font-light leading-relaxed">
           L'art de la conduite maîtrisé avec précision. Une formation premium située au cœur de la capitale, Rue Nelson Mandela, 1002 Lafayette Tunis.
         </p>
         <div class="flex flex-wrap gap-4">
-          <button class="bg-primary-container text-on-primary px-8 py-4 rounded-md font-bold text-lg shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
+          <a href="#call-section" class="bg-primary-container text-on-primary px-8 py-4 rounded-md font-bold text-lg shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
             Réserver une séance
-          </button>
-          <button class="bg-surface-container-lowest text-on-surface border border-outline-variant/30 px-8 py-4 rounded-md font-semibold text-lg hover:bg-surface-container-low transition-all">
+          </a>
+          <a href="#call-section" class="bg-surface-container-lowest text-on-surface border border-outline-variant/30 px-8 py-4 rounded-md font-semibold text-lg hover:bg-surface-container-low transition-all">
             Contacter l'auto-école
-          </button>
-          <button class="w-full md:w-auto flex items-center justify-center gap-2 text-primary font-bold px-8 py-4 group">
+          </a>
+          <a href="#call-section" class="w-full md:w-auto flex items-center justify-center gap-2 text-primary font-bold px-8 py-4 group">
             <span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="call">call</span>
             Afficher le numéro
-          </button>
+          </a>
         </div>
       </div>
-      <div class="lg:col-span-5 relative h-[500px] lg:h-[650px]">
-        <div class="absolute inset-0 rounded-[2rem] overflow-hidden shadow-2xl rotate-3 translate-y-8 bg-surface-container-high">
-          <img alt="Elite Lafayette Driving School" class="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-700" [src]="'hundai.png'"/>
+      <div class="lg:col-span-6 relative h-[250px] lg:h-[500px]">
+        <div class="absolute inset-0 rounded-[2.5rem] overflow-hidden shadow-2xl rotate-3 translate-y-8 bg-surface-container-high">
+          <img alt="Elite Lafayette Driving School" class="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-700" [src]="'gpt.png'"/>
         </div>
-        <div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-6 rounded-xl shadow-lg border-l-4 border-primary-container max-w-[200px]">
-          <p class="text-3xl font-black text-on-surface mb-1">98%</p>
-          <p class="text-xs text-on-surface-variant font-medium uppercase tracking-tighter">Taux de réussite aux examens</p>
+        <div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-5 rounded-xl shadow-lg border-l-4 border-primary-container max-w-[170px]">
+          <p class="text-2xl font-black text-on-surface mb-0.5">98%</p>
+          <p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-tighter leading-tight">Taux de réussite aux examens</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Bento Services / Tarifs Section -->
-  <section class="py-24 px-8 bg-surface" id="tarifs">
+  <!-- Success Gallery Section -->
+  <section class="py-24 px-8 bg-surface-container-lowest" id="reussite">
     <div class="max-w-7xl mx-auto">
-      <div class="mb-16 text-center md:text-left">
-        <h2 class="text-4xl font-extrabold text-on-surface tracking-tight mb-4">Nos Tarifs &amp; Services</h2>
-        <p class="text-on-surface-variant max-w-2xl font-light">Des formules adaptées à votre rythme, alliant rigueur technique et flexibilité.</p>
+      <div class="mb-16 text-center">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-green-500/10 rounded-full mb-4">
+          <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
+          <span class="text-green-600 font-bold text-xs tracking-widest uppercase">Success Stories</span>
+        </div>
+        <h2 class="text-4xl font-extrabold text-on-surface tracking-tight mb-4">Ils ont réussi avec l'Élite</h2>
+        <p class="text-on-surface-variant max-w-2xl mx-auto font-light">Chaque semaine, de nouveaux conducteurs rejoignent la route en toute confiance.</p>
       </div>
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-        <!-- Heure Conduite -->
-        <div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between group hover:bg-primary-container transition-colors duration-500">
-          <div>
-            <span class="material-symbols-outlined text-primary-container group-hover:text-white text-4xl mb-6" data-icon="speed">speed</span>
-            <h3 class="text-2xl font-bold text-on-surface group-hover:text-white mb-2">Heure de conduite</h3>
-            <p class="text-on-surface-variant group-hover:text-on-primary-container text-sm">Session pratique personnalisée with moniteur certifié.</p>
-          </div>
-          <div class="mt-8">
-            <span class="text-3xl font-black text-primary-container group-hover:text-white">25 DT</span>
-            <span class="text-sm text-on-surface-variant group-hover:text-on-primary-container"> / heure</span>
-          </div>
-        </div>
 
-        <!-- Heure Code -->
-        <div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between border-b-4 border-slate-600">
-          <div>
-            <span class="material-symbols-outlined text-slate-600 text-4xl mb-6" data-icon="menu_book">menu_book</span>
-            <h3 class="text-2xl font-bold text-on-surface mb-2">Heure de code</h3>
-            <p class="text-on-surface-variant text-sm">Formation théorique interactive en salle climatisée.</p>
-          </div>
-          <div class="mt-8">
-            <span class="text-3xl font-black text-slate-600">10 DT</span>
-            <span class="text-sm text-on-surface-variant"> / séance</span>
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+        <!-- Photo 1 -->
+        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high">
+          <img [src]="'can1.jpg'" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+            <p class="text-white font-bold text-sm">Félicitations Ahmed !</p>
           </div>
         </div>
+        <!-- Photo 2 -->
+        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high translate-y-8 md:translate-y-12">
+          <img [src]="'can2.jpg'" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+            <p class="text-white font-bold text-sm">Bravo Sarah !</p>
+          </div>
+        </div>
+        <!-- Photo 3 -->
+        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high">
+          <img [src]="'can3.jpg'" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+            <p class="text-white font-bold text-sm">Permis en poche pour Yassine</p>
+          </div>
+        </div>
+        <!-- Photo 4 -->
+        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high translate-y-8 md:translate-y-12">
+          <img [src]="'can4.jpg'" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+            <p class="text-white font-bold text-sm">Sonia l'a eu du premier coup !</p>
+          </div>
+        </div>
+      </div>
 
-        <!-- Pack Conduite (Hero of Grid) -->
-        <div class="md:row-span-2 bg-surface-container-highest p-10 rounded-xl relative overflow-hidden flex flex-col justify-between">
-          <div class="absolute top-0 right-0 p-4">
-            <span class="bg-primary-container text-white text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">Populaire</span>
-          </div>
-          <div>
-            <span class="material-symbols-outlined text-primary-container text-5xl mb-6" data-icon="stars">stars</span>
-            <h3 class="text-3xl font-extrabold text-on-surface mb-4 leading-tight">Pack Conduite Excellence</h3>
-            <p class="text-on-surface-variant mb-6">La solution complète pour une maîtrise totale du véhicule et une confiance absolue.</p>
-            <ul class="space-y-4">
-              <li class="flex items-center gap-3 text-sm font-medium">
-                <span class="material-symbols-outlined text-primary-container" data-icon="check_circle">check_circle</span>
-                20 heures de pratique
-              </li>
-              <li class="flex items-center gap-3 text-sm font-medium">
-                <span class="material-symbols-outlined text-primary-container" data-icon="check_circle">check_circle</span>
-                Accompagnement personnalisé
-              </li>
-              <li class="flex items-center gap-3 text-sm font-medium">
-                <span class="material-symbols-outlined text-primary-container" data-icon="check_circle">check_circle</span>
-                Simulation d'examen
-              </li>
-            </ul>
-          </div>
-          <div class="mt-12">
-            <button class="w-full bg-on-surface text-surface py-4 font-bold rounded-md hover:bg-primary-container transition-colors">Découvrir le prix</button>
-          </div>
-        </div>
-
-        <!-- Examen Conduite -->
-        <div class="bg-surface-container-low p-8 rounded-xl flex items-center justify-between">
-          <div class="flex items-center gap-6">
-            <div class="w-14 h-14 rounded-full bg-primary-container/10 flex items-center justify-center">
-              <span class="material-symbols-outlined text-primary-container" data-icon="assignment_turned_in">assignment_turned_in</span>
-            </div>
-            <div>
-              <h4 class="font-bold text-lg text-on-surface">Examen conduite</h4>
-              <p class="text-xs text-on-surface-variant uppercase tracking-widest">Frais de dossier inclus</p>
-            </div>
-          </div>
-          <span class="text-2xl font-black text-primary">150 DT</span>
-        </div>
-
-        <!-- Examen Code -->
-        <div class="bg-surface-container-low p-8 rounded-xl flex items-center justify-between">
-          <div class="flex items-center gap-6">
-            <div class="w-14 h-14 rounded-full bg-slate-100 flex items-center justify-center">
-              <span class="material-symbols-outlined text-slate-600" data-icon="fact_check">fact_check</span>
-            </div>
-            <div>
-              <h4 class="font-bold text-lg text-on-surface">Examen code</h4>
-              <p class="text-xs text-on-surface-variant uppercase tracking-widest">Frais administratif</p>
-            </div>
-          </div>
-          <span class="text-2xl font-black text-slate-600">80 DT</span>
-        </div>
-
-        <!-- Forfait Code -->
-        <div class="bg-surface-container-lowest p-8 rounded-xl md:col-span-2 flex flex-col md:flex-row md:items-center justify-between border-l-8 border-primary-container">
-          <div>
-            <h3 class="text-2xl font-extrabold text-on-surface mb-2">Forfait Code Illimité</h3>
-            <p class="text-on-surface-variant">Accèss illimité à nos salles d'entraînement jusqu'à obtention du diplôme.</p>
-          </div>
-          <div class="mt-6 md:mt-0 flex items-center gap-4">
-            <div class="text-right">
-              <p class="text-xs text-on-surface-variant uppercase font-bold">Formation Complète</p>
-              <p class="text-3xl font-black text-primary-container">Sur Demande</p>
-            </div>
-            <button class="bg-primary-container/10 p-4 rounded-full text-primary-container hover:bg-primary-container hover:text-white transition-all">
-              <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
-            </button>
-          </div>
-        </div>
+      <div class="mt-24 text-center">
+        <button class="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+          Voir plus de réussites
+          <span class="material-symbols-outlined">arrow_forward</span>
+        </button>
       </div>
     </div>
   </section>
 
-  <!-- Asymmetric Info Section -->
+  <!-- Asymmetric Info Section (Experience) -->
   <section class="py-24 px-8 bg-surface-container-low">
     <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-16 items-center">
       <div class="w-full lg:w-1/2">
         <div class="aspect-square relative">
           <img alt="Driving Excellence" class="w-full h-full object-cover rounded-3xl" [src]="'hundai.png'"/>
           <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-slate-700 p-8 rounded-full flex flex-col justify-center items-center text-center text-white hidden md:flex">
-            <span class="text-5xl font-black mb-2">15+</span>
+            <span class="text-5xl font-black mb-2">25+</span>
             <span class="text-sm font-medium uppercase tracking-widest">Années d'Expertise</span>
           </div>
         </div>
@@ -215,70 +166,116 @@
     </div>
   </section>
 
-  <!-- CTA Section -->
-  <section class="py-24 px-8">
-    <div class="max-w-5xl mx-auto bg-on-surface rounded-[2.5rem] p-12 md:p-20 text-center relative overflow-hidden">
-      <div class="absolute top-0 left-0 w-full h-full opacity-10 pointer-events-none">
-        <div class="absolute -top-24 -left-24 w-96 h-96 bg-primary-container rounded-full blur-[100px]"></div>
-        <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-slate-500 rounded-full blur-[100px]"></div>
-      </div>
-      <h2 class="text-4xl md:text-5xl font-black text-white mb-8 relative z-10">Prêt à prendre le volant ?</h2>
-      <p class="text-white/70 text-lg mb-12 max-w-2xl mx-auto relative z-10">Rejoignez l'élite des conducteurs dès aujourd'hui. Inscription rapide et accompagnement garanti.</p>
-      <div class="flex flex-wrap justify-center gap-6 relative z-10">
-        <button class="bg-primary-container text-white px-10 py-5 rounded-md font-extrabold text-xl hover:scale-105 transition-transform">Inscrivez-vous maintenant</button>
-        <button class="bg-white/10 backdrop-blur-md text-white border border-white/20 px-10 py-5 rounded-md font-bold text-xl hover:bg-white/20 transition-all">Consulter les disponibilités</button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Success Gallery Section -->
-  <section class="py-24 px-8 bg-surface-container-lowest" id="reussite">
+  <!-- Bento Services / Tarifs Section -->
+  <section class="py-24 px-8 bg-surface" id="tarifs">
     <div class="max-w-7xl mx-auto">
-      <div class="mb-16 text-center">
-        <div class="inline-flex items-center gap-2 px-3 py-1 bg-green-500/10 rounded-full mb-4">
-          <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>
-          <span class="text-green-600 font-bold text-xs tracking-widest uppercase">Success Stories</span>
-        </div>
-        <h2 class="text-4xl font-extrabold text-on-surface tracking-tight mb-4">Ils ont réussi avec l'Élite</h2>
-        <p class="text-on-surface-variant max-w-2xl mx-auto font-light">Chaque semaine, de nouveaux conducteurs rejoignent la route en toute confiance.</p>
+      <div class="mb-16 text-center md:text-left">
+        <h2 class="text-4xl font-extrabold text-on-surface tracking-tight mb-4">Nos Tarifs &amp; Services</h2>
+        <p class="text-on-surface-variant max-w-2xl font-light">Des formules adaptées à votre rythme, alliant rigueur technique et flexibilité.</p>
       </div>
 
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
-        <!-- Photo 1 -->
-        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high">
-          <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&q=80&w=800" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-            <p class="text-white font-bold text-sm">Félicitations Ahmed !</p>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Pack Conduite (Full Width Highlight) -->
+        <div class="md:col-span-3 bg-surface-container-highest p-10 rounded-xl relative overflow-hidden flex flex-col md:flex-row items-center justify-between gap-8 border-t-4 border-primary-container">
+          <div class="absolute top-0 right-0 p-4">
+            <span class="bg-primary-container text-white text-[10px] font-black uppercase tracking-widest px-3 py-1 rounded-full">Populaire</span>
+          </div>
+          <div class="flex-1">
+            <div class="flex items-center gap-4 mb-4">
+              <span class="material-symbols-outlined text-primary-container text-5xl" data-icon="stars">stars</span>
+              <h3 class="text-3xl font-extrabold text-on-surface leading-tight">Pack Conduite Excellence</h3>
+            </div>
+            <p class="text-on-surface-variant mb-6 max-w-2xl">La solution complète pour une maîtrise totale du véhicule et une confiance absolue.</p>
+            <ul class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+              <li class="flex items-center gap-3 text-sm font-medium">
+                <span class="material-symbols-outlined text-primary-container" data-icon="check_circle">check_circle</span>
+                20 heures de pratique
+              </li>
+              <li class="flex items-center gap-3 text-sm font-medium">
+                <span class="material-symbols-outlined text-primary-container" data-icon="check_circle">check_circle</span>
+                Accompagnement personnalisé
+              </li>
+              <li class="flex items-center gap-3 text-sm font-medium">
+                <span class="material-symbols-outlined text-primary-container" data-icon="check_circle">check_circle</span>
+                Simulation d'examen
+              </li>
+            </ul>
+          </div>
+          <div class="w-full md:w-auto shrink-0">
+            <a href="#call-section" class="w-full md:w-auto inline-block text-center bg-on-surface text-surface px-12 py-4 font-bold rounded-md hover:bg-primary-container transition-colors whitespace-nowrap">Découvrir le prix</a>
           </div>
         </div>
-        <!-- Photo 2 -->
-        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high translate-y-8 md:translate-y-12">
-          <img src="https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?auto=format&fit=crop&q=80&w=800" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-            <p class="text-white font-bold text-sm">Bravo Sarah !</p>
-          </div>
-        </div>
-        <!-- Photo 3 -->
-        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high">
-          <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&q=80&w=800" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-            <p class="text-white font-bold text-sm">Permis en poche pour Yassine</p>
-          </div>
-        </div>
-        <!-- Photo 4 -->
-        <div class="group relative aspect-[4/5] overflow-hidden rounded-2xl bg-surface-container-high translate-y-8 md:translate-y-12">
-          <img src="https://images.unsplash.com/photo-1523240795612-9a054b09667a?auto=format&fit=crop&q=80&w=800" alt="Réussite Permis" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
-          <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
-            <p class="text-white font-bold text-sm">Sonia l'a eu du premier coup !</p>
-          </div>
-        </div>
-      </div>
 
-      <div class="mt-24 text-center">
-        <button class="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
-          Voir plus de réussites
-          <span class="material-symbols-outlined">arrow_forward</span>
-        </button>
+        <!-- Heure Conduite -->
+        <div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between group hover:bg-primary-container transition-colors duration-500">
+          <div>
+            <span class="material-symbols-outlined text-primary-container group-hover:text-white text-4xl mb-6" data-icon="speed">speed</span>
+            <h3 class="text-2xl font-bold text-on-surface group-hover:text-white mb-2">Heure de conduite</h3>
+            <p class="text-on-surface-variant group-hover:text-on-primary-container text-sm">Session pratique personnalisée avec moniteur certifié.</p>
+          </div>
+          <div class="mt-8">
+            <span class="text-3xl font-black text-primary-container group-hover:text-white">25 DT</span>
+            <span class="text-sm text-on-surface-variant group-hover:text-on-primary-container"> / heure</span>
+          </div>
+        </div>
+
+        <!-- Heure Code -->
+        <div class="bg-surface-container-low p-8 rounded-xl flex flex-col justify-between border-b-4 border-slate-600">
+          <div>
+            <span class="material-symbols-outlined text-slate-600 text-4xl mb-6" data-icon="menu_book">menu_book</span>
+            <h3 class="text-2xl font-bold text-on-surface mb-2">Heure de code</h3>
+            <p class="text-on-surface-variant text-sm">Formation théorique interactive en salle climatisée.</p>
+          </div>
+          <div class="mt-8">
+            <span class="text-3xl font-black text-slate-600">10 DT</span>
+            <span class="text-sm text-on-surface-variant"> / séance</span>
+          </div>
+        </div>
+
+        <!-- Forfait Code -->
+        <div class="bg-surface-container-lowest p-8 rounded-xl flex flex-col justify-between border-l-8 border-primary-container group overflow-hidden">
+          <div class="mb-6 h-32 rounded-lg bg-surface-container-low overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&q=80&w=800" alt="Salle de Code" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+          </div>
+          <div>
+            <h3 class="text-2xl font-extrabold text-on-surface mb-2">Forfait Code Illimité</h3>
+            <p class="text-on-surface-variant text-sm">Accès illimité à nos salles d'entraînement jusqu'à obtention du diplôme.</p>
+          </div>
+          <div class="mt-8 flex items-center justify-between">
+            <span class="text-2xl font-black text-primary-container">Sur Demande</span>
+            <button class="bg-primary-container/10 p-3 rounded-full text-primary-container hover:bg-primary-container hover:text-white transition-all">
+              <span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Examen Conduite -->
+        <div class="bg-surface-container-low p-8 rounded-xl md:col-span-2 flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-14 h-14 rounded-full bg-primary-container/10 flex items-center justify-center">
+              <span class="material-symbols-outlined text-primary-container" data-icon="assignment_turned_in">assignment_turned_in</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg text-on-surface">Examen conduite</h4>
+              <p class="text-xs text-on-surface-variant uppercase tracking-widest">Frais de dossier inclus</p>
+            </div>
+          </div>
+          <span class="text-2xl font-black text-primary">150 DT</span>
+        </div>
+
+        <!-- Examen Code -->
+        <div class="bg-surface-container-low p-8 rounded-xl flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="w-14 h-14 rounded-full bg-slate-100 flex items-center justify-center">
+              <span class="material-symbols-outlined text-slate-600" data-icon="fact_check">fact_check</span>
+            </div>
+            <div>
+              <h4 class="font-bold text-lg text-on-surface">Examen code</h4>
+              <p class="text-xs text-on-surface-variant uppercase tracking-widest">Frais administratif</p>
+            </div>
+          </div>
+          <span class="text-2xl font-black text-slate-600">80 DT</span>
+        </div>
       </div>
     </div>
   </section>
@@ -312,7 +309,9 @@
               </div>
               <div>
                 <p class="font-bold text-on-surface">Horaires d'Ouverture</p>
-                <p class="text-on-surface-variant">Lun - Sam : 08:00 - 18:00</p>
+                <p class="text-on-surface-variant">Lun - Ven : 07:00 - 19:00</p>
+                <p class="text-on-surface-variant">Samedi : 07:00 - 15:00</p>
+                <p class="text-on-surface-variant text-xs italic">Dimanche : Fermé</p>
               </div>
             </div>
           </div>
@@ -328,7 +327,7 @@
           <div class="absolute inset-0 bg-primary-container/5 pointer-events-none z-10 group-hover:bg-transparent transition-colors duration-500"></div>
 
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1597.168581023759!2d10.18182767645068!3d36.81881829999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd34898166ae07%3A0x676b7e77a296b162!2sAuto%20Ecole%20Elite!5e0!3m2!1sfr!2stn!4v1713541500000!5m2!1sfr!2stn"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1597.168581023759!2d10.18182767645068!3d36.81881829999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd34898166ae07%3A0x676b7e77a296b162!2sAuto%20Ecole%20Elite!5e1!3m2!1sfr!2stn!4v1713541500000!5m2!1sfr!2stn"
             width="100%"
             height="100%"
             style="border:0; filter: contrast(1.1) saturate(1.1);"
@@ -356,31 +355,68 @@
       </div>
     </div>
   </section>
+
+  <!-- Social & Direct Contact Section -->
+  <section id="call-section" class="py-16 px-8 bg-surface-container-lowest">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <!-- Phone & WhatsApp -->
+        <div class="bg-surface-container-low p-8 rounded-3xl border border-outline-variant/20 flex flex-col items-center text-center">
+          <div class="w-16 h-16 bg-primary-container/10 flex items-center justify-center rounded-2xl mb-6">
+            <span class="material-symbols-outlined text-primary-container text-3xl">call</span>
+          </div>
+          <h3 class="text-2xl font-bold text-on-surface mb-2">Appelez-nous</h3>
+          <p class="text-on-surface-variant mb-6">Contact direct pour vos questions ou par WhatsApp.</p>
+          <div class="flex flex-col sm:flex-row gap-3 w-full">
+            <a href="tel:+21652810111" class="flex-1 flex items-center justify-center gap-3 bg-surface-container-high hover:bg-primary-container hover:text-white transition-all py-4 rounded-xl font-bold text-lg">
+              <span class="material-symbols-outlined">smartphone</span>
+              52 810 111
+            </a>
+            <a href="https://wa.me/21652810111" target="_blank" class="flex-1 flex items-center justify-center gap-3 bg-green-500/10 text-green-600 hover:bg-green-500 hover:text-white transition-all py-4 rounded-xl font-bold text-lg">
+              <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.067 2.877 1.215 3.076.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+              </svg>
+              WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <!-- Facebook Contact -->
+        <div class="bg-[#1877F2]/5 p-8 rounded-3xl border border-[#1877F2]/20 flex flex-col items-center text-center">
+          <div class="w-16 h-16 bg-[#1877F2] flex items-center justify-center rounded-2xl mb-6 shadow-lg shadow-[#1877F2]/20">
+            <svg class="w-8 h-8 text-white fill-current" viewBox="0 0 24 24">
+              <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+          </div>
+          <h3 class="text-2xl font-bold text-on-surface mb-2">Facebook</h3>
+          <p class="text-on-surface-variant mb-6">Rejoignez notre communauté en ligne.</p>
+          <a href="https://www.facebook.com/AutoEcoleEliteLafayette" target="_blank" class="w-full flex items-center justify-center gap-3 bg-[#1877F2] hover:bg-[#166fe5] text-white transition-all py-4 rounded-xl font-bold text-lg shadow-xl shadow-[#1877F2]/20">
+            Page officielle
+            <span class="material-symbols-outlined">open_in_new</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
-<!-- Footer -->
-<footer class="w-full py-12 px-8 bg-surface-container-high">
-  <div class="flex flex-col md:flex-row justify-between items-center gap-8 max-w-7xl mx-auto">
-    <div class="flex flex-col items-center md:items-start gap-4">
-      <div class="flex items-center gap-2 font-['Manrope'] font-bold text-on-surface text-xl">
-        <img [src]="'elite-logo-500.png'" alt="Elite Lafayette Logo" class="h-20 w-20 object-contain">
-        ELITE LAFAYETTE
+<!-- Footer Placeholder -->
+<footer class="bg-surface-container-lowest py-12 px-8 border-t border-outline-variant/10">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
+    <div class="flex flex-col gap-2 items-center md:items-start text-center md:text-left">
+      <div class="flex items-center gap-3">
+        <img [src]="'elite-logo-500.png'" alt="Elite Lafayette Logo" class="h-20 w-auto">
+        <div class="text-2xl font-black text-primary-container">Élite Lafayette</div>
       </div>
-      <p class="text-on-surface-variant text-sm font-['Inter'] tracking-wide">© 2024 Elite Lafayette. Kinetic Precision Driving.</p>
+      <p class="text-sm text-on-surface-variant">L'excellence dans l'apprentissage de la conduite.</p>
     </div>
-    <nav class="flex flex-wrap justify-center gap-8">
-      <a class="text-red-600 font-semibold font-['Inter'] text-sm tracking-wide hover:text-red-400 transition-colors" href="#">Services</a>
-      <a class="text-on-surface-variant font-['Inter'] text-sm tracking-wide hover:text-red-600 transition-colors hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">Tarifs</a>
-      <a class="text-on-surface-variant font-['Inter'] text-sm tracking-wide hover:text-red-600 transition-colors hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">Contact</a>
-      <a class="text-on-surface-variant font-['Inter'] text-sm tracking-wide hover:text-red-600 transition-colors hover:underline decoration-red-600 decoration-2 underline-offset-4" href="#">Mentions Légales</a>
-    </nav>
-    <div class="flex gap-4">
-      <div class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-white transition-all cursor-pointer">
-        <span class="material-symbols-outlined text-lg" data-icon="share">share</span>
-      </div>
-      <div class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-primary-container hover:text-white transition-all cursor-pointer">
-        <span class="material-symbols-outlined text-lg" data-icon="language">language</span>
-      </div>
+    <div class="flex gap-6 text-on-surface-variant font-medium">
+      <a href="#" class="hover:text-primary transition-colors">Politique de confidentialité</a>
+      <a href="#" class="hover:text-primary transition-colors">Mentions légales</a>
+    </div>
+    <div class="text-sm text-on-surface-variant">
+      © 2024 Auto École Élite Lafayette. Tous droits réservés.
     </div>
   </div>
 </footer>
