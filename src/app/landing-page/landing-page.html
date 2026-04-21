@@ -1,9 +1,9 @@
 <!-- Navigation Placeholder -->
-<nav class="fixed top-0 left-0 right-0 bg-surface/80 backdrop-blur-md z-50 border-b border-outline-variant/30 px-8 py-4">
+<nav class="hidden md:block fixed top-0 left-0 right-0 bg-surface/80 backdrop-blur-md z-50 border-b border-outline-variant/30 px-8 py-4">
   <div class="max-w-7xl mx-auto flex justify-between items-center">
     <div class="flex items-center gap-3">
       <img [src]="'elite-logo-500.png'" alt="Elite Lafayette Logo" class="h-20 w-auto">
-      <div class="text-2xl font-black text-primary-container">Élite Lafayette</div>
+      <div class="text-2xl font-black text-primary-container">ELITE LAFAYETTE</div>
     </div>
     <div class="hidden md:flex gap-8 font-bold text-on-surface-variant">
       <a href="#" class="hover:text-primary transition-colors">Accueil</a>
@@ -19,49 +19,43 @@
 
 <main class="pt-24 bg-white">
   <!-- Hero Section -->
-  <section class="relative overflow-hidden min-h-[751px] flex items-center px-8 bg-white">
-    <!-- Background Image with Red Overlay -->
-    <div class="absolute inset-0 z-0">
-      <img src="assets/images/hundai.png" alt="Driving" class="w-full h-full object-cover opacity-10">
-      <!-- Red Tint Overlay (très clair/subtil) -->
-      <div class="absolute inset-0 bg-red-100/10 mix-blend-multiply"></div>
-    </div>
+  <section class="relative overflow-hidden min-h-screen lg:min-h-[751px] flex items-center px-6 md:px-8 bg-white">
 
-    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center relative z-10">
-      <div class="lg:col-span-6">
-        <div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 rounded-full mb-6">
-          <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
-          <span class="text-primary font-bold text-xs tracking-widest uppercase font-label">Formation d'Excellence</span>
+    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center relative z-10 py-12 lg:py-0">
+      <div class="lg:col-span-7 flex flex-col items-center lg:items-start text-center lg:text-left">
+        <!-- Mobile Logo -->
+        <div class="md:hidden mb-8">
+          <img [src]="'elite-logo-500.png'" alt="Elite Lafayette Logo" class="h-20 w-auto">
         </div>
-        <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-on-surface mb-6 leading-[1.1]">
+        <div class="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 rounded-full mb-6 w-fit">
+          <span class="w-2 h-2 rounded-full bg-primary-container animate-pulse"></span>
+          <span class="text-primary font-bold text-[10px] md:text-xs tracking-widest uppercase font-label">Formation d'Excellence</span>
+        </div>
+        <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold tracking-tight text-on-surface mb-6 leading-[1.1]">
           Auto école <span class="text-primary-container">élite Lafayette</span> tunis
         </h1>
-        <p class="text-xl text-primary font-bold mb-4 italic">
+        <p class="text-lg md:text-xl text-primary font-bold mb-4 italic">
           "Sérieux, Innovant, Professionnels et avec des Tarifs Compétitifs"
         </p>
-        <p class="text-xl text-on-surface-variant mb-10 max-w-xl font-light leading-relaxed">
+        <p class="text-base md:text-xl text-on-surface-variant mb-10 max-w-xl font-light leading-relaxed">
           L'art de la conduite maîtrisé avec précision. Une formation premium située au cœur de la capitale, Rue Nelson Mandela, 1002 Lafayette Tunis.
         </p>
-        <div class="flex flex-wrap gap-4">
-          <a href="#call-section" class="bg-primary-container text-on-primary px-8 py-4 rounded-md font-bold text-lg shadow-xl hover:shadow-primary/20 transition-all active:scale-95">
+        <div class="flex flex-col sm:flex-row flex-wrap justify-center lg:justify-start gap-4 w-full sm:w-auto">
+          <a href="#call-section" class="bg-primary-container text-on-primary px-8 py-4 rounded-md font-bold text-lg shadow-xl hover:shadow-primary/20 transition-all active:scale-95 text-center">
             Réserver une séance
           </a>
-          <a href="#call-section" class="bg-surface-container-lowest text-on-surface border border-outline-variant/30 px-8 py-4 rounded-md font-semibold text-lg hover:bg-surface-container-low transition-all">
+          <a href="#call-section" class="bg-surface-container-lowest text-on-surface border border-outline-variant/30 px-8 py-4 rounded-md font-semibold text-lg hover:bg-surface-container-low transition-all text-center">
             Contacter l'auto-école
-          </a>
-          <a href="#call-section" class="w-full md:w-auto flex items-center justify-center gap-2 text-primary font-bold px-8 py-4 group">
-            <span class="material-symbols-outlined group-hover:scale-110 transition-transform" data-icon="call">call</span>
-            Afficher le numéro
           </a>
         </div>
       </div>
-      <div class="lg:col-span-6 relative h-[250px] lg:h-[500px]">
-        <div class="absolute inset-0 rounded-[2.5rem] overflow-hidden shadow-2xl rotate-3 translate-y-8 bg-surface-container-high">
+      <div class="lg:col-span-5 relative h-[300px] sm:h-[400px] lg:h-[500px] w-full max-w-lg mx-auto lg:mx-0">
+        <div class="absolute inset-0 rounded-[2.5rem] overflow-hidden shadow-2xl lg:rotate-3 lg:translate-y-8 bg-surface-container-high">
           <img alt="Elite Lafayette Driving School" class="w-full h-full object-cover grayscale-[0.2] hover:grayscale-0 transition-all duration-700" [src]="'gpt.png'"/>
         </div>
-        <div class="absolute -bottom-6 -left-6 bg-surface-container-lowest p-5 rounded-xl shadow-lg border-l-4 border-primary-container max-w-[170px]">
-          <p class="text-2xl font-black text-on-surface mb-0.5">98%</p>
-          <p class="text-[10px] text-on-surface-variant font-bold uppercase tracking-tighter leading-tight">Taux de réussite aux examens</p>
+        <div class="absolute -bottom-6 -left-4 md:-left-6 bg-surface-container-lowest p-4 md:p-5 rounded-xl shadow-lg border-l-4 border-primary-container max-w-[140px] md:max-w-[170px] z-20">
+          <p class="text-xl md:text-2xl font-black text-on-surface mb-0.5">98%</p>
+          <p class="text-[9px] md:text-[10px] text-on-surface-variant font-bold uppercase tracking-tighter leading-tight">Taux de réussite aux examens</p>
         </div>
       </div>
     </div>
@@ -111,10 +105,10 @@
       </div>
 
       <div class="mt-24 text-center">
-        <button class="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
+        <a href="https://www.facebook.com/AutoEcoleEliteLafayette" target="_blank" class="inline-flex items-center gap-2 text-primary font-bold hover:gap-4 transition-all">
           Voir plus de réussites
           <span class="material-symbols-outlined">arrow_forward</span>
-        </button>
+        </a>
       </div>
     </div>
   </section>
@@ -125,9 +119,9 @@
       <div class="w-full lg:w-1/2">
         <div class="aspect-square relative">
           <img alt="Driving Excellence" class="w-full h-full object-cover rounded-3xl" [src]="'hundai.png'"/>
-          <div class="absolute -bottom-10 -right-10 w-64 h-64 bg-slate-700 p-8 rounded-full flex flex-col justify-center items-center text-center text-white hidden md:flex">
-            <span class="text-5xl font-black mb-2">25+</span>
-            <span class="text-sm font-medium uppercase tracking-widest">Années d'Expertise</span>
+          <div class="absolute -bottom-6 -right-6 md:-bottom-10 md:-right-10 w-32 h-32 md:w-64 md:h-64 bg-slate-700 p-4 md:p-8 rounded-full flex flex-col justify-center items-center text-center text-white z-20 shadow-xl">
+            <span class="text-2xl md:text-5xl font-black mb-1 md:mb-2">25+</span>
+            <span class="text-[8px] md:text-sm font-medium uppercase tracking-widest leading-tight">Années d'Expertise</span>
           </div>
         </div>
       </div>
@@ -202,7 +196,7 @@
             </ul>
           </div>
           <div class="w-full md:w-auto shrink-0">
-            <a href="#call-section" class="w-full md:w-auto inline-block text-center bg-on-surface text-surface px-12 py-4 font-bold rounded-md hover:bg-primary-container transition-colors whitespace-nowrap">Découvrir le prix</a>
+            <button (click)="scrollTo('call-section')" class="w-full md:w-auto inline-block text-center bg-on-surface text-surface px-12 py-4 font-bold rounded-md hover:bg-primary-container transition-colors whitespace-nowrap">Découvrir le prix</button>
           </div>
         </div>
 
@@ -315,7 +309,7 @@
               </div>
             </div>
           </div>
-          <a href="https://www.google.com/maps/dir/?api=1&destination=Rue+Nelson+Mandela+1002+Lafayette+Tunis" target="_blank" class="inline-flex items-center justify-center gap-3 bg-on-surface text-surface px-8 py-4 rounded-md font-bold text-lg hover:bg-primary-container transition-all group w-fit">
+          <a href="https://www.google.com/maps/place/Auto+%C3%A9cole+%C3%A9lite+Lafayette+tunis/@36.8090038,10.1817949,447m/data=!3m1!1e3!4m6!3m5!1s0x12fd355d7906043b:0xdeacee0c879bbf65!8m2!3d36.8090038!4d10.1817949!16s%2Fg%2F11h55yhstp" target="_blank" class="inline-flex items-center justify-center gap-3 bg-on-surface text-surface px-8 py-4 rounded-md font-bold text-lg hover:bg-primary-container transition-all group w-fit">
             Ouvrir dans Google Maps
             <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">directions</span>
           </a>
@@ -327,7 +321,7 @@
           <div class="absolute inset-0 bg-primary-container/5 pointer-events-none z-10 group-hover:bg-transparent transition-colors duration-500"></div>
 
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1597.168581023759!2d10.18182767645068!3d36.81881829999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd34898166ae07%3A0x676b7e77a296b162!2sAuto%20Ecole%20Elite!5e1!3m2!1sfr!2stn!4v1713541500000!5m2!1sfr!2stn"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d447.2831526487779!2d10.1817949!3d36.8090038!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x12fd355d7906043b%3A0xdeacee0c879bbf65!2sAuto%20%C3%A9cole%20%C3%A9lite%20Lafayette%20tunis!5e1!3m2!1sen!2stn!4v1713541500000!5m2!1sen!2stn"
             width="100%"
             height="100%"
             style="border:0; filter: contrast(1.1) saturate(1.1);"
@@ -347,7 +341,7 @@
                 <p class="text-xs font-bold text-on-surface">Auto École Élite Lafayette</p>
               </div>
             </div>
-            <a href="https://maps.app.goo.gl/eYGmuXpk9jFUy6CV8" target="_blank" class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:bg-primary-container hover:text-white transition-all">
+            <a href="https://www.google.com/maps/place/Auto+%C3%A9cole+%C3%A9lite+Lafayette+tunis/@36.8090038,10.1817949,447m/data=!3m1!1e3!4m6!3m5!1s0x12fd355d7906043b:0xdeacee0c879bbf65!8m2!3d36.8090038!4d10.1817949!16s%2Fg%2F11h55yhstp" target="_blank" class="w-10 h-10 rounded-full bg-surface-container-highest flex items-center justify-center hover:bg-primary-container hover:text-white transition-all">
               <span class="material-symbols-outlined text-sm">launch</span>
             </a>
           </div>
